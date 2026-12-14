@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Simple Skills University</title>
     <link href="/css/assignment1.css" rel="stylesheet">
 </head>
 <body>
@@ -18,13 +18,15 @@
                 <li><a href="#courses">Courses</a></li>
                 <li><a href="#gallery">Campus Gallery</a></li>
                 <li><a href="#students">Students</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#location">Location</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
 
-     <section id="about">
+        <section id="about">
             <h2>About Our University</h2>
 
             <p>
@@ -54,7 +56,7 @@
             </p>
         </section>
 
-      <section id="courses">
+        <section id="courses">
             <h2>Our Courses</h2>
             <p>Explore some of the programs available at Simple Skills University:</p>
 
@@ -63,10 +65,9 @@
                 <li>Master of Computer Applications (MCA)</li>
                 <li>Bachelor of Business Administration (BBA)</li>
                 <li>Master of Business Administration (MBA)</li>
-                </ol>
+            </ol>
         </section>
 
-   
         <section id="gallery">
             <h2>Campus Gallery</h2>
 
@@ -81,11 +82,10 @@
             </figure>
         </section>
 
-        <!-- Student table -->
         <section id="students">
             <h2>Student Records</h2>
 
-            <table>
+            <table border="3" cellpadding="5" cellspacing="2">
                 <caption>First Year Student Information (Semester I)</caption>
                 <thead>
                     <tr>
@@ -136,8 +136,36 @@
             </table>
         </section>
 
-    </main>
+        <!-- NEW: Video Section -->
+        <section id="video">
+            <h2>Discover Our College</h2>
+            <p>Watch this short video to get to know Simple Skills University.</p>
 
+           <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/abc123"
+    title="Simple Skills University Introduction Video"
+    allowfullscreen>
+</iframe>
+        </section>
+
+        <!-- NEW: Map Section -->
+        <section id="location">
+            <h2>Our Location</h2>
+            <p>Visit us at our campus. Find us on the map below:</p>
+
+            <iframe
+                width="600"
+                height="400"
+                src="https://www.google.com/maps?q=Pune,Maharashtra,India&output=embed"
+                title="Simple Skills University Location Map"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+        </section>
+
+    </main>
 
     <footer>
         <p>

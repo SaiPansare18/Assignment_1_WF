@@ -11,7 +11,7 @@ body {
     background-color:wheat;
 }
 
-/* Header */
+
 header {
     background-color: rgb(3, 130, 134);
     color: #ffffff;
@@ -61,6 +61,7 @@ main {
 
 section {
     margin-bottom: 40px;
+    color: brown;
 }
 
 h2 {
@@ -108,21 +109,6 @@ caption {
     text-align: left;
 }
 
-th,
-td {
-    border: 1px solid #9aa5b1;
-    padding: 10px;
-    text-align: left;
-}
-
-thead {
-    background-color: cadetblue;
-    color: #ffffff;
-}
-
-tbody tr:nth-child(even) {
-    background-color: #e8edf2;
-}
 
 footer {
     background-color: rgb(3, 130, 134);
@@ -133,4 +119,18 @@ footer {
 
 footer a {
     color: #fbe9a6;
+}
+
+iframe {
+    width: 100%;
+    max-width: 100%;
+    border: 0;
+}
+
+#video iframe {
+    height: 400px;
+}
+
+#location iframe {
+    height: 400px;
 }
